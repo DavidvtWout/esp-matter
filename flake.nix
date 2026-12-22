@@ -26,6 +26,7 @@
           # uvx --python 3.14 --from idf-component-manager compote component pack --name esp_matter --version <version>
           # Upload:
           # uvx --python 3.14 --from idf-component-manager compote component upload --namespace davidvtwout --name esp_matter --version <version>
+          # This uploads the component to https://components.espressif.com/components/davidvtwout/esp_matter
           uv
         ];
         shellHook = preCommitCheck.shellHook;
